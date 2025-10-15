@@ -1,0 +1,55 @@
+.event-details {
+  background: #f8f9fa;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.event-info p {
+  margin-bottom: 0.8rem;
+  font-size: 1.1rem;
+}
+
+.event-info i {
+  width: 20px;
+  margin-right: 8px;
+  color: #007bff;
+}
+
+.event-status {
+  margin-top: 1rem;
+}
+
+.event-status .badge {
+  font-size: 0.9rem;
+  padding: 0.5rem 1rem;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.action-buttons .btn {
+  min-width: 120px;
+}
+
+.img-fluid {
+  border: 3px solid #dee2e6;
+}
+
+@media (max-width: 768px) {
+  .event-details {
+    padding: 1rem;
+  }
+  
+  .action-buttons {
+    justify-content: center;
+  }
+  
+  .action-buttons .btn {
+    flex: 1;
+    min-width: auto;
+  }
+}
